@@ -1,0 +1,1 @@
+[Field guide](https://github.com/MotoMoto1234/Arcane-Express/wiki) · [Project](https://github.com/MotoMoto1234/Arcane-Express) · [Manifest for v0.6.1](https://github.com/MotoMoto1234/Arcane-Express/releases/download/v0.6.1/module.json)
